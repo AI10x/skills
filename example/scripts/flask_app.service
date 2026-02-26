@@ -1,0 +1,12 @@
+[Unit]
+Description=Flask Application Daemon
+After=network.target
+
+[Service]
+User=root
+WorkingDirectory=/home/emmanuel-nsanga/projecting/flask-example
+ExecStart=/home/emmanuel-nsanga/projecting/flask-example/venv/bin/python /home/emmanuel-nsanga/projecting/flask-example/scripts/run_flask_ssl.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
